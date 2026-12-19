@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spotlight 2 • Module 1: The Town Mouse & the Country Mouse (стр. 62) — 10 Игр</title>
+<style>
+  :root {
+    --bg1: #FF6B6B;
+    --bg2: #FFD93D;
+    --bg3: #6BCB77;
+    --bg4: #4D96FF;
+    --bg5: #9B5DE5;
+    --card: #FFFFFF;
+    --text: #22223B;
+    --muted: #5C677D;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #FF9A9E 0%, #FECFEF 25%, #A1C4FD 60%, #C2E9FB 100%);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 16px;
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  .header {
+    background: linear-gradient(90deg, #FF512F, #DD2476, #6A11CB, #2575FC);
+    color: #fff;
+    padding: 20px;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+    text-align: center;
+    margin-bottom: 18px;
+  }
+  .header h1 {
+    margin: 0 0 8px;
+    font-size: 1.6rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+  }
+  .header p {
+    margin: 0;
+    font-size: 1rem;
+    opacity: 0.95;
+  }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    padding: 14px;
+    border-radius: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    margin-bottom: 18px;
+  }
+  .stars-badge {
+    background: linear-gradient(45deg, #F7971E, #FFD200);
+    color: #222;
+    font-weight: 800;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 10px rgba(247,151,30,0.4);
+  }
+  .btn {
+    border: none;
+    border-radius: 14px;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.12s, box-shadow 0.12s;
+    color: #fff;
+  }
+  .btn:active { transform: scale(0.96); }
+  .btn-music { background: linear-gradient(45deg, #FF416C, #FF4B2B); }
+  .btn-cheat { background: linear-gradient(45deg, #11998E, #38EF7D); }
+  .btn-cert  { background: linear-gradient(45deg, #8E2DE2, #4A00E0); }
+  .btn-all   { background: linear-gradient(45deg, #F2994A, #F2C94C); color: #222; }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-bottom: 18px;
+  }
+  .tab-btn {
+    border: 3px solid transparent;
+    border-radius: 14px;
+    padding: 9px 14px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    cursor: pointer;
+    background: #fff;
+    color: var(--text);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  }
+  .tab-btn.active {
+    background: #FFD93D;
+    border-color: #FF6B6B;
+    transform: translateY(-2px);
+  }
+  .tab-btn.done {
+    background: #D8F3DC;
+    border-color: #2D6A4F;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-top: 8px solid var(--bg4);
+  }
+  .card h2 {
+    margin: 0 0 8px;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .task-desc {
+    color: var(--muted);
+    margin: 0 0 16px;
+    font-size: 1rem;
+  }
+  .speak-btn {
+    background: #E0F2FE;
+    color: #0369A1;
+    border: 2px solid #7DD3FC;
+    border-radius: 12px;
+    padding: 6px 12px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  .speak-btn:hover { background: #BAE6FD; }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+  }
+  .item-box {
+    background: #F8FAFC;
+    border: 3px solid #E2E8F0;
+    border-radius: 18px;
+    padding: 14px;
+    text-align: center;
+  }
+  .emoji-big {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 8px;
+  }
+  select, input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid #CBD5E1;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 6px;
+    background: #fff;
+  }
+  .opt-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  .opt-btn {
+    background: #EEF2FF;
+    border: 2px solid #A5B4FC;
+    border-radius: 12px;
+    padding: 8px 14px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.95rem;
+  }
+  .opt-btn.selected {
+    background: #4F46E5;
+    color: #fff;
+    border-color: #312E81;
+  }
+  .check-row {
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn-check {
+    background: linear-gradient(45deg, #00B09B, #96C93D);
+    font-size: 1.05rem;
+    padding: 12px 24px;
+  }
+  .feedback {
+    font-weight: 800;
+    font-size: 1rem;
+    padding: 8px 14px;
+    border-radius: 12px;
+  }
+  .feedback.ok { background: #DCFCE7; color: #166534; }
+  .feedback.err { background: #FEE2E2; color: #991B1B; }
+
+  .email-paper {
+    background: #FFFDF5;
+    border: 3px dashed #F59E0B;
+    border-radius: 18px;
+    padding: 18px;
+    font-size: 1.1rem;
+    line-height: 1.9;
+  }
+  .inline-sel {
+    width: auto;
+    display: inline-block;
+    padding: 4px 10px;
+    border-color: #F59E0B;
+    background: #FEF3C7;
+  }
+
+  .word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .chip {
+    background: #FCE7F3;
+    border: 2px solid #F472B6;
+    border-radius: 12px;
+    padding: 8px 14px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .sentence-slot {
+    min-height: 46px;
+    background: #F1F5F9;
+    border: 2px dashed #94A3B8;
+    border-radius: 12px;
+    padding: 8px 12px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: #1E293B;
+    margin-bottom: 10px;
+  }
+
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 1000;
+    padding: 16px;
+    overflow-y: auto;
+  }
+  .modal-box {
+    max-width: 720px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 24px;
+    padding: 24px;
+    position: relative;
+  }
+  .close-modal {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: #EF4444;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-weight: 900;
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+  table.cheat-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+  }
+  table.cheat-table th, table.cheat-table td {
+    border: 2px solid #E2E8F0;
+    padding: 10px;
+    text-align: left;
+  }
+  table.cheat-table th {
+    background: #FEF08A;
+  }
+
+  .cert-frame {
+    border: 10px double #F59E0B;
+    border-radius: 20px;
+    padding: 24px;
+    text-align: center;
+    background: radial-gradient(circle, #FFFBEB 0%, #FEF3C7 100%);
+  }
+  .cert-title {
+    font-size: 2rem;
+    color: #B45309;
+    margin: 8px 0;
+  }
+  .cert-name {
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: #1D4ED8;
+    border-bottom: 3px solid #1D4ED8;
+    display: inline-block;
+    padding: 4px 20px;
+    margin: 10px 0;
+  }
+  @media print {
+    body * { visibility: hidden; }
+    #certPrintArea, #certPrintArea * { visibility: visible; }
+    #certPrintArea {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🐭 Spotlight 2 • Module 1: The Town Mouse &amp; the Country Mouse (стр. 62)</h1>
+    <p>10 ярких интерактивных игр • Озвучка слов • Весёлая музыка • Шпаргалка и Сертификат на 300 звёзд!</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="stars-badge">⭐ Звёзды: <span id="starCount">0</span> / 300</div>
+    <button class="btn btn-music" id="musicBtn" onclick="toggleMusic()">🎵 Музыка: ВКЛ/ВЫКЛ</button>
+    <button class="btn btn-cheat" onclick="openModal('cheatModal')">📖 Шпаргалка (Русский)</button>
+    <button class="btn btn-cert" onclick="openModal('certModal')">🏆 Сертификат (300 ⭐)</button>
+    <button class="btn btn-all" id="viewModeBtn" onclick="toggleAllGames()">📋 Показать все 10 игр сразу</button>
+  </div>
+
+  <div class="tabs" id="tabsBar"></div>
+
+  <div id="gamesContainer">
+
+    <!-- ИГРА 1 -->
+    <div class="card game-card" data-game="1" style="border-top-color:#FF6B6B;">
+      <h2>
+        <span>🎮 Игра 1. Упр. 1 (стр. 62): Соотнеси слова с картинками</span>
+        <button class="speak-btn" onclick="speakText('a town, a small house, two mice, a bare room')">🔊 Озвучить все</button>
+      </h2>
+      <p class="task-desc">Выбери правильную английскую фразу для каждой картинки из учебника (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <span class="emoji-big">🏙️</span>
+          <div><strong>Картинка 1:</strong> Город</div>
+          <select id="g1_1">
+            <option value="">-- Выбери фразу --</option>
+            <option value="a">a bare room</option>
+            <option value="b">two mice</option>
+            <option value="c">a town</option>
+            <option value="d">a small house</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <span class="emoji-big">🏠🏡</span>
+          <div><strong>Картинка 2:</strong> Маленький домик (стрелка)</div>
+          <select id="g1_2">
+            <option value="">-- Выбери фразу --</option>
+            <option value="a">a bare room</option>
+            <option value="b">two mice</option>
+            <option value="c">a town</option>
+            <option value="d">a small house</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <span class="emoji-big">🐭🐭</span>
+          <div><strong>Картинка 3:</strong> Две мышки</div>
+          <select id="g1_3">
+            <option value="">-- Выбери фразу --</option>
+            <option value="a">a bare room</option>
+            <option value="b">two mice</option>
+            <option value="c">a town</option>
+            <option value="d">a small house</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <span class="emoji-big">🪟📦</span>
+          <div><strong>Картинка 4:</strong> Пустая комната</div>
+          <select id="g1_4">
+            <option value="">-- Выбери фразу --</option>
+            <option value="a">a bare room</option>
+            <option value="b">two mice</option>
+            <option value="c">a town</option>
+            <option value="d">a small house</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame1()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb1"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 2 -->
+    <div class="card game-card" data-game="2" style="border-top-color:#FFD93D;">
+      <h2>
+        <span>💌 Игра 2. Упр. 2 (стр. 62): Закончи электронное письмо</span>
+        <button class="speak-btn" onclick="speakText('Dear Town Mouse, Please come to my house. It is very nice. Lots of love, Country Mouse.')">🔊 Послушать письмо</button>
+      </h2>
+      <p class="task-desc">Вставь пропущенные слова в письмо деревенского мышонка (максимум 30 ⭐).</p>
+      <div class="email-paper">
+        Dear
+        <select id="g2_1" class="inline-sel">
+          <option value="">...</option>
+          <option value="Town">Town</option>
+          <option value="Country">Country</option>
+          <option value="Cat">Cat</option>
+        </select>
+        Mouse,<br>
+        Please come to my
+        <select id="g2_2" class="inline-sel">
+          <option value="">...</option>
+          <option value="house">house</option>
+          <option value="room">room</option>
+          <option value="town">town</option>
+        </select>
+        . It’s very nice.<br>
+        Lots of love,<br>
+        Country
+        <select id="g2_3" class="inline-sel">
+          <option value="">...</option>
+          <option value="Mouse">Mouse</option>
+          <option value="House">House</option>
+          <option value="Dog">Dog</option>
+        </select>
+        .
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame2()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb2"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 3 -->
+    <div class="card game-card" data-game="3" style="border-top-color:#6BCB77;">
+      <h2>
+        <span>🎧 Игра 3. Угадай на слух! (Аудирование)</span>
+      </h2>
+      <p class="task-desc">Нажми на кнопку с динамиком, послушай слово и выбери правильный перевод (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <button class="speak-btn" onclick="speakText('a bare room')">🔊 Слушать слово 1</button>
+          <select id="g3_1">
+            <option value="">-- Перевод --</option>
+            <option value="bare">Пустая комната</option>
+            <option value="town">Большой город</option>
+            <option value="mice">Две мышки</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <button class="speak-btn" onclick="speakText('two mice')">🔊 Слушать слово 2</button>
+          <select id="g3_2">
+            <option value="">-- Перевод --</option>
+            <option value="house">Маленький дом</option>
+            <option value="mice">Две мышки</option>
+            <option value="love">С любовью</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <button class="speak-btn" onclick="speakText('a small house')">🔊 Слушать слово 3</button>
+          <select id="g3_3">
+            <option value="">-- Перевод --</option>
+            <option value="house">Маленький домик</option>
+            <option value="bare">Пустая комната</option>
+            <option value="town">Город</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame3()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb3"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 4 -->
+    <div class="card game-card" data-game="4" style="border-top-color:#4D96FF;">
+      <h2>
+        <span>🧩 Игра 4. Собери предложение из слов</span>
+        <button class="speak-btn" onclick="speakText('Please come to my house.')">🔊 Подсказка</button>
+      </h2>
+      <p class="task-desc">Нажимай на слова по порядку, чтобы получилось: «Пожалуйста, приходи в мой дом» (максимум 30 ⭐).</p>
+      <div class="sentence-slot" id="g4_slot"></div>
+      <div class="word-bank" id="g4_bank">
+        <button class="chip" onclick="addWord4('house.')">house.</button>
+        <button class="chip" onclick="addWord4('Please')">Please</button>
+        <button class="chip" onclick="addWord4('my')">my</button>
+        <button class="chip" onclick="addWord4('come')">come</button>
+        <button class="chip" onclick="addWord4('to')">to</button>
+      </div>
+      <button class="speak-btn" onclick="resetWord4()">🔄 Очистить</button>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame4()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb4"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 5 -->
+    <div class="card game-card" data-game="5" style="border-top-color:#9B5DE5;">
+      <h2>
+        <span>🏙️ vs 🏡 Игра 5. Кто где живёт? (Town Mouse или Country Mouse)</span>
+      </h2>
+      <p class="task-desc">Определи, к какому мышонку относятся эти слова и картинки (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <span class="emoji-big">🏙️</span>
+          <div><strong>a town</strong> (город)</div>
+          <select id="g5_1">
+            <option value="">-- Кто? --</option>
+            <option value="town">Town Mouse (Городской)</option>
+            <option value="country">Country Mouse (Деревенский)</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <span class="emoji-big">🏡</span>
+          <div><strong>a small house</strong> (маленький домик)</div>
+          <select id="g5_2">
+            <option value="">-- Кто? --</option>
+            <option value="town">Town Mouse (Городской)</option>
+            <option value="country">Country Mouse (Деревенский)</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <span class="emoji-big">🪟</span>
+          <div><strong>a bare room</strong> (пустая комната)</div>
+          <select id="g5_3">
+            <option value="">-- Кто? --</option>
+            <option value="town">Town Mouse (Городской)</option>
+            <option value="country">Country Mouse (Деревенский)</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame5()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb5"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 6 -->
+    <div class="card game-card" data-game="6" style="border-top-color:#F15BB5;">
+      <h2>
+        <span>🔤 Игра 6. Вставь пропущенную букву!</span>
+      </h2>
+      <p class="task-desc">Впиши одну английскую букву в каждое слово со страницы 62 (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <div>🏙️ Город: <strong>t _ w n</strong></div>
+          <input type="text" id="g6_1" maxlength="1" placeholder="Буква...">
+        </div>
+        <div class="item-box">
+          <div>🏠 Дом: <strong>h o _ s e</strong></div>
+          <input type="text" id="g6_2" maxlength="1" placeholder="Буква...">
+        </div>
+        <div class="item-box">
+          <div>🐭 Мышь: <strong>m o _ s e</strong></div>
+          <input type="text" id="g6_3" maxlength="1" placeholder="Буква...">
+        </div>
+        <div class="item-box">
+          <div>🚪 Комната: <strong>r o _ m</strong></div>
+          <input type="text" id="g6_4" maxlength="1" placeholder="Буква...">
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame6()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb6"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 7 -->
+    <div class="card game-card" data-game="7" style="border-top-color:#00BBF9;">
+      <h2>
+        <span>🐭🐭 Игра 7. Один или много? (One mouse — Two mice)</span>
+        <button class="speak-btn" onclick="speakText('one mouse, two mice')">🔊 Послушать</button>
+      </h2>
+      <p class="task-desc">В английском слово «мышь» (mouse) во множественном числе превращается в «mice»! Выбери верное слово (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <span class="emoji-big">🐭</span>
+          <div>1 мышка = <strong>one ...</strong></div>
+          <select id="g7_1">
+            <option value="">-- Выбери --</option>
+            <option value="mouse">mouse</option>
+            <option value="mice">mice</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <span class="emoji-big">🐭🐭</span>
+          <div>2 мышки = <strong>two ...</strong></div>
+          <select id="g7_2">
+            <option value="">-- Выбери --</option>
+            <option value="mouse">mouse</option>
+            <option value="mice">mice</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame7()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb7"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 8 -->
+    <div class="card game-card" data-game="8" style="border-top-color:#00F5D4;">
+      <h2>
+        <span>🔍 Игра 8. Найди лишнее слово!</span>
+      </h2>
+      <p class="task-desc">В каждой строчке одно слово не подходит по смыслу. Найди его (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <div>Строчка 1: <strong>town, house, room, apple</strong></div>
+          <select id="g8_1">
+            <option value="">-- Лишнее слово --</option>
+            <option value="town">town</option>
+            <option value="house">house</option>
+            <option value="apple">apple</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <div>Строчка 2: <strong>small, bare, nice, mouse</strong></div>
+          <select id="g8_2">
+            <option value="">-- Лишнее слово --</option>
+            <option value="small">small</option>
+            <option value="bare">bare</option>
+            <option value="mouse">mouse</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame8()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb8"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 9 -->
+    <div class="card game-card" data-game="9" style="border-top-color:#FF9F1C;">
+      <h2>
+        <span>✅❌ Игра 9. Правда или Ложь? (True or False)</span>
+      </h2>
+      <p class="task-desc">Прочитай утверждения по картинкам и письму со страницы 62 и ответь: Правда или Ложь (максимум 30 ⭐).</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <div>1. На картинке №3 нарисованы <strong>two mice</strong> (две мышки).</div>
+          <select id="g9_1">
+            <option value="">-- Ответ --</option>
+            <option value="true">Правда (True)</option>
+            <option value="false">Ложь (False)</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <div>2. На картинке №4 нарисован огромный город (<strong>a town</strong>).</div>
+          <select id="g9_2">
+            <option value="">-- Ответ --</option>
+            <option value="true">Правда (True)</option>
+            <option value="false">Ложь (False)</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <div>3. Письмо в упр. 2 написал <strong>Country Mouse</strong>.</div>
+          <select id="g9_3">
+            <option value="">-- Ответ --</option>
+            <option value="true">Правда (True)</option>
+            <option value="false">Ложь (False)</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame9()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb9"></div>
+      </div>
+    </div>
+
+    <!-- ИГРА 10 -->
+    <div class="card game-card" data-game="10" style="border-top-color:#E71D36;">
+      <h2>
+        <span>🚀 Игра 10. Финальный Супер-Блиц (30 ⭐)</span>
+        <button class="speak-btn" onclick="speakText('It is very nice. Lots of love.')">🔊 Послушать</button>
+      </h2>
+      <p class="task-desc">Переведи фразы из письма на русский язык и забери финальные звёзды!</p>
+      <div class="grid-2">
+        <div class="item-box">
+          <div><strong>1. Dear Town Mouse</strong></div>
+          <select id="g10_1">
+            <option value="">-- Перевод --</option>
+            <option value="dear">Дорогой Городской Мышонок</option>
+            <option value="bye">Пока, Деревенский Мышонок</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <div><strong>2. It’s very nice.</strong></div>
+          <select id="g10_2">
+            <option value="">-- Перевод --</option>
+            <option value="nice">Он очень милый / красивый.</option>
+            <option value="bad">Он очень плохой.</option>
+          </select>
+        </div>
+        <div class="item-box">
+          <div><strong>3. Lots of love</strong></div>
+          <select id="g10_3">
+            <option value="">-- Перевод --</option>
+            <option value="love">С большой любовью</option>
+            <option value="food">Много сыра</option>
+          </select>
+        </div>
+      </div>
+      <div class="check-row">
+        <button class="btn btn-check" onclick="checkGame10()">Проверить (+30 ⭐)</button>
+        <div class="feedback" id="fb10"></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- МОДАЛЬНОЕ ОКНО: ШПАРГАЛКА -->
+<div class="modal" id="cheatModal">
+  <div class="modal-box">
+    <button class="close-modal" onclick="closeModal('cheatModal')">✕</button>
+    <h2>📖 Шпаргалка на русском языке (Spotlight 2, стр. 62)</h2>
+    <p>Нажимай на кнопку 🔊, чтобы послушать правильное английское произношение!</p>
+    <table class="cheat-table">
+      <thead>
+        <tr>
+          <th>Английская фраза</th>
+          <th>Как читается (русскими буквами)</th>
+          <th>Перевод на русский</th>
+          <th>Звук</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>a bare room</strong></td>
+          <td>[э бэа рум]</td>
+          <td>пустая комната</td>
+          <td><button class="speak-btn" onclick="speakText('a bare room')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>two mice</strong></td>
+          <td>[ту майс]</td>
+          <td>две мышки (1 мышь — <em>a mouse</em> [э маус])</td>
+          <td><button class="speak-btn" onclick="speakText('two mice')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>a town</strong></td>
+          <td>[э таун]</td>
+          <td>город</td>
+          <td><button class="speak-btn" onclick="speakText('a town')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>a small house</strong></td>
+          <td>[э смол хаус]</td>
+          <td>маленький домик</td>
+          <td><button class="speak-btn" onclick="speakText('a small house')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>Dear Town Mouse,</strong></td>
+          <td>[Диа Таун Маус]</td>
+          <td>Дорогой Городской Мышонок,</td>
+          <td><button class="speak-btn" onclick="speakText('Dear Town Mouse')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>Please come to my house.</strong></td>
+          <td>[Плиз кам ту май хаус]</td>
+          <td>Пожалуйста, приходи в мой дом.</td>
+          <td><button class="speak-btn" onclick="speakText('Please come to my house')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>It’s very nice.</strong></td>
+          <td>[Итс вэри найс]</td>
+          <td>Он очень милый / хороший.</td>
+          <td><button class="speak-btn" onclick="speakText('It is very nice')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>Lots of love,</strong></td>
+          <td>[Лотс ов лав]</td>
+          <td>С большой любовью,</td>
+          <td><button class="speak-btn" onclick="speakText('Lots of love')">🔊</button></td>
+        </tr>
+        <tr>
+          <td><strong>Country Mouse</strong></td>
+          <td>[Кантри Маус]</td>
+          <td>Деревенский Мышонок</td>
+          <td><button class="speak-btn" onclick="speakText('Country Mouse')">🔊</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- МОДАЛЬНОЕ ОКНО: СЕРТИФИКАТ -->
+<div class="modal" id="certModal">
+  <div class="modal-box">
+    <button class="close-modal" onclick="closeModal('certModal')">✕</button>
+    <h2>🏆 Наградной сертификат (до 300 звёзд)</h2>
+    <div style="margin-bottom:14px;">
+      <label><strong>Впиши имя ученика:</strong></label>
+      <input type="text" id="studentNameInput" placeholder="Например: Амина или Али" oninput="updateCertName()">
+    </div>
+    <div id="certPrintArea">
+      <div class="cert-frame">
+        <div style="font-size:2.5rem;">🐭🏅🌟</div>
+        <div class="cert-title">СЕРТИФИКАТ ЧЕМПИОНА</div>
+        <p style="font-size:1.1rem; margin:6px 0;">Настоящим награждается</p>
+        <div class="cert-name" id="certStudentName">Юный Знаток Английского</div>
+        <p style="font-size:1.1rem; margin:10px 0;">
+          за успешное прохождение 10 интерактивных игр по теме<br>
+          <strong>Spotlight 2 • Module 1: The Town Mouse &amp; the Country Mouse (стр. 62)</strong>
+        </p>
+        <div style="font-size:1.5rem; font-weight:900; color:#D97706; margin:12px 0;">
+          Набрано звёзд: <span id="certStars">0</span> из 300 ⭐
+        </div>
+        <div id="certRank" style="font-weight:700; color:#059669;">Статус: Начинающий исследователь!</div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:16px;">
+      <button class="btn btn-cert" onclick="window.print()">🖨️ Распечатать / Сохранить в PDF</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const scores = {1:0, 2:0, 3:0, 4:0, 5:0, 6:0, 7:0, 8:0, 9:0, 10:0};
+  let currentTab = 1;
+  let showAll = false;
+
+  // Вкладки
+  const tabsBar = document.getElementById('tabsBar');
+  for (let i = 1; i <= 10; i++) {
+    const b = document.createElement('button');
+    b.className = 'tab-btn' + (i === 1 ? ' active' : '');
+    b.id = 'tab_' + i;
+    b.textContent = 'Игра ' + i;
+    b.onclick = () => selectTab(i);
+    tabsBar.appendChild(b);
+  }
+
+  function selectTab(n) {
+    currentTab = n;
+    showAll = false;
+    document.getElementById('viewModeBtn').textContent = '📋 Показать все 10 игр сразу';
+    document.querySelectorAll('.game-card').forEach(c => {
+      c.style.display = (parseInt(c.dataset.game) === n) ? 'block' : 'none';
+    });
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab_' + n).classList.add('active');
+  }
+
+  function toggleAllGames() {
+    showAll = !showAll;
+    const btn = document.getElementById('viewModeBtn');
+    if (showAll) {
+      btn.textContent = '📑 Показать по одной игре';
+      document.querySelectorAll('.game-card').forEach(c => c.style.display = 'block');
+    } else {
+      selectTab(currentTab);
+    }
+  }
+  selectTab(1);
+
+  function setScore(gameNum, pts, fbId, isOk, msg) {
+    scores[gameNum] = pts;
+    const total = Object.values(scores).reduce((a, b) => a + b, 0);
+    document.getElementById('starCount').textContent = total;
+    document.getElementById('certStars').textContent = total;
+    const rank = document.getElementById('certRank');
+    if (total >= 270) rank.textContent = 'Статус: Супер-Мастер Spotlight 2! 🏆';
+    else if (total >= 180) rank.textContent = 'Статус: Отличник английского! 🌟';
+    else rank.textContent = 'Статус: Уверенный ученик! 👍';
+
+    const fb = document.getElementById(fbId);
+    fb.textContent = msg;
+    fb.className = 'feedback ' + (isOk ? 'ok' : 'err');
+
+    const tab = document.getElementById('tab_' + gameNum);
+    if (pts === 30) tab.classList.add('done');
+    playTone(isOk ? 660 : 220, 0.18);
+  }
+
+  // Проверка Игры 1
+  function checkGame1() {
+    let ok = 0;
+    if (document.getElementById('g1_1').value === 'c') ok++;
+    if (document.getElementById('g1_2').value === 'd') ok++;
+    if (document.getElementById('g1_3').value === 'b') ok++;
+    if (document.getElementById('g1_4').value === 'a') ok++;
+    const pts = Math.round((ok / 4) * 30);
+    setScore(1, pts, 'fb1', ok === 4, ok === 4 ? 'Отлично! Все 4 картинки верны! +30 ⭐' : `Верно ${ok} из 4. Попробуй ещё раз! (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 2
+  function checkGame2() {
+    let ok = 0;
+    if (document.getElementById('g2_1').value === 'Town') ok++;
+    if (document.getElementById('g2_2').value === 'house') ok++;
+    if (document.getElementById('g2_3').value === 'Mouse') ok++;
+    const pts = ok * 10;
+    setScore(2, pts, 'fb2', ok === 3, ok === 3 ? 'Супер! Письмо готово! +30 ⭐' : `Верно ${ok} из 3 слов. (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 3
+  function checkGame3() {
+    let ok = 0;
+    if (document.getElementById('g3_1').value === 'bare') ok++;
+    if (document.getElementById('g3_2').value === 'mice') ok++;
+    if (document.getElementById('g3_3').value === 'house') ok++;
+    const pts = ok * 10;
+    setScore(3, pts, 'fb3', ok === 3, ok === 3 ? 'Браво! Отличный слух! +30 ⭐' : `Угадано ${ok} из 3. (+${pts} ⭐)`);
+  }
+
+  // Игра 4: сборка предложения
+  let words4 = [];
+  function addWord4(w) {
+    if (!words4.includes(w)) {
+      words4.push(w);
+      document.getElementById('g4_slot').textContent = words4.join(' ');
+      playTone(520, 0.08);
+    }
+  }
+  function resetWord4() {
+    words4 = [];
+    document.getElementById('g4_slot').textContent = '';
+  }
+  function checkGame4() {
+    const ans = words4.join(' ');
+    const isOk = ans === 'Please come to my house.';
+    setScore(4, isOk ? 30 : 0, 'fb4', isOk, isOk ? 'Правильно: Please come to my house. +30 ⭐' : 'Порядок слов неверный. Нажми «Очистить» и попробуй снова!');
+  }
+
+  // Проверка Игры 5
+  function checkGame5() {
+    let ok = 0;
+    if (document.getElementById('g5_1').value === 'town') ok++;
+    if (document.getElementById('g5_2').value === 'country') ok++;
+    if (document.getElementById('g5_3').value === 'country') ok++;
+    const pts = ok * 10;
+    setScore(5, pts, 'fb5', ok === 3, ok === 3 ? 'Верно! Ты отлично знаешь героев! +30 ⭐' : `Верно ${ok} из 3. (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 6
+  function checkGame6() {
+    let ok = 0;
+    if (document.getElementById('g6_1').value.trim().toLowerCase() === 'o') ok++;
+    if (document.getElementById('g6_2').value.trim().toLowerCase() === 'u') ok++;
+    if (document.getElementById('g6_3').value.trim().toLowerCase() === 'u') ok++;
+    if (document.getElementById('g6_4').value.trim().toLowerCase() === 'o') ok++;
+    const pts = Math.round((ok / 4) * 30);
+    setScore(6, pts, 'fb6', ok === 4, ok === 4 ? 'Все буквы на месте! +30 ⭐' : `Верно ${ok} из 4 букв. (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 7
+  function checkGame7() {
+    let ok = 0;
+    if (document.getElementById('g7_1').value === 'mouse') ok++;
+    if (document.getElementById('g7_2').value === 'mice') ok++;
+    const pts = ok * 15;
+    setScore(7, pts, 'fb7', ok === 2, ok === 2 ? 'Точно! One mouse, two mice! +30 ⭐' : `Верно ${ok} из 2. (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 8
+  function checkGame8() {
+    let ok = 0;
+    if (document.getElementById('g8_1').value === 'apple') ok++;
+    if (document.getElementById('g8_2').value === 'mouse') ok++;
+    const pts = ok * 15;
+    setScore(8, pts, 'fb8', ok === 2, ok === 2 ? 'Молодец! Лишние слова найдены! +30 ⭐' : `Верно ${ok} из 2. (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 9
+  function checkGame9() {
+    let ok = 0;
+    if (document.getElementById('g9_1').value === 'true') ok++;
+    if (document.getElementById('g9_2').value === 'false') ok++;
+    if (document.getElementById('g9_3').value === 'true') ok++;
+    const pts = ok * 10;
+    setScore(9, pts, 'fb9', ok === 3, ok === 3 ? 'Безупречно! Все 3 ответа верны! +30 ⭐' : `Верно ${ok} из 3. (+${pts} ⭐)`);
+  }
+
+  // Проверка Игры 10
+  function checkGame10() {
+    let ok = 0;
+    if (document.getElementById('g10_1').value === 'dear') ok++;
+    if (document.getElementById('g10_2').value === 'nice') ok++;
+    if (document.getElementById('g10_3').value === 'love') ok++;
+    const pts = ok * 10;
+    setScore(10, pts, 'fb10', ok === 3, ok === 3 ? 'Финиш! Ты прошёл все 10 игр! Открой сертификат! +30 ⭐' : `Верно ${ok} из 3. (+${pts} ⭐)`);
+  }
+
+  // Модальные окна
+  function openModal(id) { document.getElementById(id).style.display = 'block'; }
+  function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+  function updateCertName() {
+    const val = document.getElementById('studentNameInput').value.trim();
+    document.getElementById('certStudentName').textContent = val || 'Юный Знаток Английского';
+  }
+
+  // Английская озвучка (Web Speech API)
+  function speakText(text) {
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US';
+      u.rate = 0.85;
+      window.speechSynthesis.speak(u);
+    }
+  }
+
+  // Простой синтезатор мелодии и звуков (Web Audio API)
+  let audioCtx = null;
+  let musicTimer = null;
+  let musicPlaying = false;
+  const melody = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.00, 783.99];
+  let noteIdx = 0;
+
+  function playTone(freq, dur) {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + dur);
+    } catch (e) {}
+  }
+
+  function toggleMusic() {
+    const btn = document.getElementById('musicBtn');
+    if (musicPlaying) {
+      clearInterval(musicTimer);
+      musicPlaying = false;
+      btn.textContent = '🎵 Музыка: ВЫКЛ';
+    } else {
+      musicPlaying = true;
+      btn.textContent = '🎵 Музыка: ИГРАЕТ';
+      musicTimer = setInterval(() => {
+        playTone(melody[noteIdx % melody.length], 0.25);
+        noteIdx++;
+      }, 420);
+    }
+  }
+</script>
+</body>
+</html>
